@@ -169,6 +169,7 @@ const EVENT_URLS = {
     '20261222': 'https://www.instagram.com/p/DflQExnnyTr/?img_index=1',
     '20261226': 'https://www.instagram.com/p/DgbjT_pn9YK/?img_index=1',
     '20270108': 'https://www.instagram.com/p/DhRewnlH5cP/?img_index=1',
+    '20270119': 'https://www.instagram.com/sayaya.mama/p/DhWeOK6gZwp/',
 };
 
 // 同じ日に複数の予定がある場合は { '予定名のキーワード': URL } で振り分ける
